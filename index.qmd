@@ -1,10 +1,40 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "Computer Science Student | Software Engineer"
 ---
 
-# Title 1 Header
-## Title 2 Header
+# Garrison Liu
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I am a Computer Science student at Brigham Young University–Idaho with experience
+in embedded software, software testing, full-stack development, and open-source
+contributions. I enjoy building reliable software that connects thoughtful
+engineering with practical user needs.
+
+## What I work on
+
+- **Embedded systems:** Developing and testing vehicle pedal-input software for
+  the Formula Hybrid Electric Society.
+- **Full-stack applications:** Building RooMatch, an apartment-management
+  platform with assignment, eligibility, and review workflows.
+- **macOS development:** Creating SolarTint, a SwiftUI app that adjusts screen
+  color temperature using the sun's position.
+- **Software quality:** Testing medical-device software and contributing fixes
+  to open-source projects.
+
+## Featured projects
+
+### RooMatch
+
+A full-stack apartment-management platform for housing staff, built with React,
+TypeScript, ASP.NET Core, and MySQL.
+
+### SolarTint
+
+A SwiftUI macOS app that adjusts display color temperature based on real-time
+solar elevation. [View the project on GitHub](https://github.com/InsideEmpire/SolarTint).
+
+## Get in touch
+
+[Email me](mailto:garrison.liu@outlook.com) ·
+[LinkedIn](https://www.linkedin.com/in/garrisonliu/) ·
+[View my resume](resume.qmd)
