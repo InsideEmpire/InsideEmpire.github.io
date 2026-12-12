@@ -3,8 +3,6 @@ title: "Scheme Interpreter"
 sidebar: projects
 ---
 
-# Scheme Interpreter
-
 Python · [GitHub](https://github.com/InsideEmpire/ReplSchemeLite)
 
 This project implements a small Scheme interpreter in Python. It reads Scheme

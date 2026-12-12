@@ -3,8 +3,6 @@ title: "Projects"
 sidebar: projects
 ---
 
-# Projects
-
 - [RooMatch](projects/roomatch.qmd) — apartment management platform built with
   React, TypeScript, ASP.NET Core, and MySQL.
 - [SolarTint](projects/solartint.qmd) — macOS screen color-temperature app

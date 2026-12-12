@@ -3,8 +3,6 @@ title: "DigitClassifier"
 sidebar: projects
 ---
 
-# DigitClassifier
-
 RISC-V Assembly, Python · [GitHub](https://github.com/InsideEmpire/DigitClassifier-RISC-V)
 
 DigitClassifier is a handwritten-digit classifier that runs its neural-network

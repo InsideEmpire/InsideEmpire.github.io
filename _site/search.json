@@ -15,7 +15,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Projects\n\nRooMatch — apartment management platform built with React, TypeScript, ASP.NET Core, and MySQL.\nSolarTint — macOS screen color-temperature app built with Swift and SwiftUI.\nDigitClassifier — RISC-V neural-network inference for handwritten digit classification.\nBearMaps — Java map rastering and route finding with A* search.\nScheme Interpreter — Scheme parser, interpreter, and interactive REPL built with Python.\n\n\n\n\n\n Back to top",
+    "text": "RooMatch — apartment management platform built with React, TypeScript, ASP.NET Core, and MySQL.\nSolarTint — macOS screen color-temperature app built with Swift and SwiftUI.\nDigitClassifier — RISC-V neural-network inference for handwritten digit classification.\nBearMaps — Java map rastering and route finding with A* search.\nScheme Interpreter — Scheme parser, interpreter, and interactive REPL built with Python.\n\n\n\n\n Back to top",
     "crumbs": [
       "Home",
       "Projects"
@@ -26,7 +26,7 @@
     "href": "projects/roomatch.html",
     "title": "RooMatch",
     "section": "",
-    "text": "October 2026 · React, TypeScript, ASP.NET Core (.NET 10), MySQL\nRooMatch is a full-stack apartment-management platform built to help housing staff manage apartment inventory and student assignments. It brings assignment and review work into one application, with rules that help staff assess whether an assignment can proceed.\n\n\nThe application supports the process of assigning students to apartments and reviewing those assignments. The workflow is designed around the information housing staff need to make and evaluate assignment decisions.\n\n\n\n\nValidates contract information and student eligibility as part of the assignment process.\nTracks apartment capacity and detects conflicts before assignments are finalized.\n\n\n\n\nThe client is built with React and TypeScript. The application uses an ASP.NET Core (.NET 10) backend and MySQL for data storage.",
+    "text": "October 2026 · React, TypeScript, ASP.NET Core (.NET 10), MySQL\nRooMatch is a full-stack apartment-management platform built to help housing staff manage apartment inventory and student assignments. It brings assignment and review work into one application, with rules that help staff assess whether an assignment can proceed.",
     "crumbs": [
       "Home",
       "RooMatch"
@@ -36,8 +36,8 @@
     "objectID": "projects/roomatch.html#assignment-and-review-workflows",
     "href": "projects/roomatch.html#assignment-and-review-workflows",
     "title": "RooMatch",
-    "section": "",
-    "text": "The application supports the process of assigning students to apartments and reviewing those assignments. The workflow is designed around the information housing staff need to make and evaluate assignment decisions.",
+    "section": "Assignment and review workflows",
+    "text": "Assignment and review workflows\nThe application supports the process of assigning students to apartments and reviewing those assignments. The workflow is designed around the information housing staff need to make and evaluate assignment decisions.",
     "crumbs": [
       "Home",
       "RooMatch"
@@ -47,8 +47,8 @@
     "objectID": "projects/roomatch.html#validation-and-capacity-checks",
     "href": "projects/roomatch.html#validation-and-capacity-checks",
     "title": "RooMatch",
-    "section": "",
-    "text": "Validates contract information and student eligibility as part of the assignment process.\nTracks apartment capacity and detects conflicts before assignments are finalized.",
+    "section": "Validation and capacity checks",
+    "text": "Validation and capacity checks\n\nValidates contract information and student eligibility as part of the assignment process.\nTracks apartment capacity and detects conflicts before assignments are finalized.",
     "crumbs": [
       "Home",
       "RooMatch"
@@ -58,8 +58,8 @@
     "objectID": "projects/roomatch.html#technology",
     "href": "projects/roomatch.html#technology",
     "title": "RooMatch",
-    "section": "",
-    "text": "The client is built with React and TypeScript. The application uses an ASP.NET Core (.NET 10) backend and MySQL for data storage.",
+    "section": "Technology",
+    "text": "Technology\nThe client is built with React and TypeScript. The application uses an ASP.NET Core (.NET 10) backend and MySQL for data storage.",
     "crumbs": [
       "Home",
       "RooMatch"
@@ -70,7 +70,7 @@
     "href": "projects/bearmaps.html",
     "title": "BearMaps",
     "section": "",
-    "text": "Java · GitHub\nBearMaps is a Java mapping application built around OpenStreetMap data. It supports map rastering and route finding, bringing geographic data and routing requests together in one application.\n\n\nThe application parses OpenStreetMap data into a graph that can be used by its map and routing features. It serves map API requests and generates rasterized map output.\n\n\n\nFor route requests, BearMaps searches the map graph with the A* algorithm to find a path between locations. The project also includes a custom hash-table data structure.\n\n\n\nImplemented in Java, with OpenStreetMap data as the source for map features and the graph used in route finding.",
+    "text": "Java · GitHub\nBearMaps is a Java mapping application built around OpenStreetMap data. It supports map rastering and route finding, bringing geographic data and routing requests together in one application.",
     "crumbs": [
       "Home",
       "BearMaps"
@@ -80,8 +80,8 @@
     "objectID": "projects/bearmaps.html#map-data-and-rastering",
     "href": "projects/bearmaps.html#map-data-and-rastering",
     "title": "BearMaps",
-    "section": "",
-    "text": "The application parses OpenStreetMap data into a graph that can be used by its map and routing features. It serves map API requests and generates rasterized map output.",
+    "section": "Map data and rastering",
+    "text": "Map data and rastering\nThe application parses OpenStreetMap data into a graph that can be used by its map and routing features. It serves map API requests and generates rasterized map output.",
     "crumbs": [
       "Home",
       "BearMaps"
@@ -91,8 +91,8 @@
     "objectID": "projects/bearmaps.html#route-finding",
     "href": "projects/bearmaps.html#route-finding",
     "title": "BearMaps",
-    "section": "",
-    "text": "For route requests, BearMaps searches the map graph with the A* algorithm to find a path between locations. The project also includes a custom hash-table data structure.",
+    "section": "Route finding",
+    "text": "Route finding\nFor route requests, BearMaps searches the map graph with the A* algorithm to find a path between locations. The project also includes a custom hash-table data structure.",
     "crumbs": [
       "Home",
       "BearMaps"
@@ -102,8 +102,8 @@
     "objectID": "projects/bearmaps.html#technology",
     "href": "projects/bearmaps.html#technology",
     "title": "BearMaps",
-    "section": "",
-    "text": "Implemented in Java, with OpenStreetMap data as the source for map features and the graph used in route finding.",
+    "section": "Technology",
+    "text": "Technology\nImplemented in Java, with OpenStreetMap data as the source for map features and the graph used in route finding.",
     "crumbs": [
       "Home",
       "BearMaps"
@@ -114,7 +114,7 @@
     "href": "projects/digitclassifier.html",
     "title": "DigitClassifier",
     "section": "",
-    "text": "RISC-V Assembly, Python · GitHub\nDigitClassifier is a handwritten-digit classifier that runs its neural-network inference pipeline in RISC-V assembly. The project applies the model to images from the MNIST dataset and produces a predicted digit.\n\n\nThe assembly implementation carries out the operations needed to transform an input image into a classification. It includes matrix operations, ReLU activation, and an Argmax step that selects the predicted class.\n\n\n\nPython unit tests verify the implementation’s operations and classification behavior, providing a way to check the low-level assembly work.\n\n\n\nRISC-V assembly is used for the inference implementation, with Python used for testing.",
+    "text": "RISC-V Assembly, Python · GitHub\nDigitClassifier is a handwritten-digit classifier that runs its neural-network inference pipeline in RISC-V assembly. The project applies the model to images from the MNIST dataset and produces a predicted digit.",
     "crumbs": [
       "Home",
       "DigitClassifier"
@@ -124,8 +124,8 @@
     "objectID": "projects/digitclassifier.html#inference-pipeline",
     "href": "projects/digitclassifier.html#inference-pipeline",
     "title": "DigitClassifier",
-    "section": "",
-    "text": "The assembly implementation carries out the operations needed to transform an input image into a classification. It includes matrix operations, ReLU activation, and an Argmax step that selects the predicted class.",
+    "section": "Inference pipeline",
+    "text": "Inference pipeline\nThe assembly implementation carries out the operations needed to transform an input image into a classification. It includes matrix operations, ReLU activation, and an Argmax step that selects the predicted class.",
     "crumbs": [
       "Home",
       "DigitClassifier"
@@ -135,8 +135,8 @@
     "objectID": "projects/digitclassifier.html#testing",
     "href": "projects/digitclassifier.html#testing",
     "title": "DigitClassifier",
-    "section": "",
-    "text": "Python unit tests verify the implementation’s operations and classification behavior, providing a way to check the low-level assembly work.",
+    "section": "Testing",
+    "text": "Testing\nPython unit tests verify the implementation’s operations and classification behavior, providing a way to check the low-level assembly work.",
     "crumbs": [
       "Home",
       "DigitClassifier"
@@ -146,8 +146,8 @@
     "objectID": "projects/digitclassifier.html#technology",
     "href": "projects/digitclassifier.html#technology",
     "title": "DigitClassifier",
-    "section": "",
-    "text": "RISC-V assembly is used for the inference implementation, with Python used for testing.",
+    "section": "Technology",
+    "text": "Technology\nRISC-V assembly is used for the inference implementation, with Python used for testing.",
     "crumbs": [
       "Home",
       "DigitClassifier"
@@ -200,7 +200,7 @@
     "href": "projects/scheme-interpreter.html",
     "title": "Scheme Interpreter",
     "section": "",
-    "text": "Python · GitHub\nThis project implements a small Scheme interpreter in Python. It reads Scheme expressions, parses them with a recursive-descent parser, and evaluates them in an interactive REPL.\n\n\nThe parser turns input expressions into structures the interpreter can evaluate. The REPL makes it possible to enter expressions interactively and inspect their results as the interpreter runs.\n\n\n\n\nSupports higher-order functions, allowing functions to be used as values and passed to other functions.\nImplements lexical scoping with environment-based closures so functions retain the environment in which they were defined.\n\n\n\n\nBuilt in Python, using a recursive-descent parser, interpreter, and interactive REPL.",
+    "text": "Python · GitHub\nThis project implements a small Scheme interpreter in Python. It reads Scheme expressions, parses them with a recursive-descent parser, and evaluates them in an interactive REPL.",
     "crumbs": [
       "Home",
       "Scheme Interpreter"
@@ -210,8 +210,8 @@
     "objectID": "projects/scheme-interpreter.html#parsing-and-evaluation",
     "href": "projects/scheme-interpreter.html#parsing-and-evaluation",
     "title": "Scheme Interpreter",
-    "section": "",
-    "text": "The parser turns input expressions into structures the interpreter can evaluate. The REPL makes it possible to enter expressions interactively and inspect their results as the interpreter runs.",
+    "section": "Parsing and evaluation",
+    "text": "Parsing and evaluation\nThe parser turns input expressions into structures the interpreter can evaluate. The REPL makes it possible to enter expressions interactively and inspect their results as the interpreter runs.",
     "crumbs": [
       "Home",
       "Scheme Interpreter"
@@ -221,8 +221,8 @@
     "objectID": "projects/scheme-interpreter.html#language-features",
     "href": "projects/scheme-interpreter.html#language-features",
     "title": "Scheme Interpreter",
-    "section": "",
-    "text": "Supports higher-order functions, allowing functions to be used as values and passed to other functions.\nImplements lexical scoping with environment-based closures so functions retain the environment in which they were defined.",
+    "section": "Language features",
+    "text": "Language features\n\nSupports higher-order functions, allowing functions to be used as values and passed to other functions.\nImplements lexical scoping with environment-based closures so functions retain the environment in which they were defined.",
     "crumbs": [
       "Home",
       "Scheme Interpreter"
@@ -232,8 +232,8 @@
     "objectID": "projects/scheme-interpreter.html#technology",
     "href": "projects/scheme-interpreter.html#technology",
     "title": "Scheme Interpreter",
-    "section": "",
-    "text": "Built in Python, using a recursive-descent parser, interpreter, and interactive REPL.",
+    "section": "Technology",
+    "text": "Technology\nBuilt in Python, using a recursive-descent parser, interpreter, and interactive REPL.",
     "crumbs": [
       "Home",
       "Scheme Interpreter"
@@ -244,7 +244,7 @@
     "href": "projects/solartint.html",
     "title": "SolarTint",
     "section": "",
-    "text": "January 2026 · Swift, SwiftUI · GitHub\nSolarTint is a macOS app that adjusts screen color temperature in response to the sun’s position. It combines location information and solar-position calculations to make the screen adjustment follow real-time solar elevation.\n\n\nThe app uses CoreLocation together with solar-position algorithms to determine solar elevation. This information drives the color-temperature adjustment in real time.\n\n\n\nSolarTint renders the adjustment as an overlay and transitions smoothly between color settings. The overlay is designed to preserve normal system interaction while the screen appearance changes.\n\n\n\nBuilt for macOS with Swift and SwiftUI, with CoreLocation for location services and custom solar-position calculations for the adjustment behavior.",
+    "text": "January 2026 · Swift, SwiftUI · GitHub\nSolarTint is a macOS app that adjusts screen color temperature in response to the sun’s position. It combines location information and solar-position calculations to make the screen adjustment follow real-time solar elevation.",
     "crumbs": [
       "Home",
       "SolarTint"
@@ -254,8 +254,8 @@
     "objectID": "projects/solartint.html#location-aware-adjustment",
     "href": "projects/solartint.html#location-aware-adjustment",
     "title": "SolarTint",
-    "section": "",
-    "text": "The app uses CoreLocation together with solar-position algorithms to determine solar elevation. This information drives the color-temperature adjustment in real time.",
+    "section": "Location-aware adjustment",
+    "text": "Location-aware adjustment\nThe app uses CoreLocation together with solar-position algorithms to determine solar elevation. This information drives the color-temperature adjustment in real time.",
     "crumbs": [
       "Home",
       "SolarTint"
@@ -265,8 +265,8 @@
     "objectID": "projects/solartint.html#screen-rendering",
     "href": "projects/solartint.html#screen-rendering",
     "title": "SolarTint",
-    "section": "",
-    "text": "SolarTint renders the adjustment as an overlay and transitions smoothly between color settings. The overlay is designed to preserve normal system interaction while the screen appearance changes.",
+    "section": "Screen rendering",
+    "text": "Screen rendering\nSolarTint renders the adjustment as an overlay and transitions smoothly between color settings. The overlay is designed to preserve normal system interaction while the screen appearance changes.",
     "crumbs": [
       "Home",
       "SolarTint"
@@ -276,8 +276,8 @@
     "objectID": "projects/solartint.html#technology",
     "href": "projects/solartint.html#technology",
     "title": "SolarTint",
-    "section": "",
-    "text": "Built for macOS with Swift and SwiftUI, with CoreLocation for location services and custom solar-position calculations for the adjustment behavior.",
+    "section": "Technology",
+    "text": "Technology\nBuilt for macOS with Swift and SwiftUI, with CoreLocation for location services and custom solar-position calculations for the adjustment behavior.",
     "crumbs": [
       "Home",
       "SolarTint"

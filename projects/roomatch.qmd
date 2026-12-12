@@ -3,8 +3,6 @@ title: "RooMatch"
 sidebar: projects
 ---
 
-# RooMatch
-
 `October 2026` · React, TypeScript, ASP.NET Core (.NET 10), MySQL
 
 RooMatch is a full-stack apartment-management platform built to help housing

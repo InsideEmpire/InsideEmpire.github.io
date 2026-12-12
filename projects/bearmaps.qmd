@@ -3,8 +3,6 @@ title: "BearMaps"
 sidebar: projects
 ---
 
-# BearMaps
-
 Java · [GitHub](https://github.com/InsideEmpire/BearMap)
 
 BearMaps is a Java mapping application built around OpenStreetMap data. It

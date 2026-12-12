@@ -3,8 +3,6 @@ title: "SolarTint"
 sidebar: projects
 ---
 
-# SolarTint
-
 `January 2026` · Swift, SwiftUI · [GitHub](https://github.com/InsideEmpire/SolarTint)
 
 SolarTint is a macOS app that adjusts screen color temperature in response to
