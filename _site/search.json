@@ -1,488 +1,336 @@
 [
   {
-    "objectID": "competition.html",
-    "href": "competition.html",
-    "title": "about me",
+    "objectID": "awards/ihack-2026.html",
+    "href": "awards/ihack-2026.html",
+    "title": "BYU-Idaho i-Hack 2026",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "BYU-Idaho i-Hack 2026: Hack the Norm\nHonorable Mention · November 2026 · Rexburg, Idaho\n\nLed a team during a 24-hour hackathon, coordinating task assignments and project priorities.\nDelivered a completed team project that received an Honorable Mention.\n\n\n\n\n\n Back to top",
     "crumbs": [
-      "Competition"
+      "Home",
+      "BYU-Idaho i-Hack 2026"
     ]
   },
   {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
-    "title": "about me",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "Projects\n\nRooMatch — apartment management platform built with React, TypeScript, ASP.NET Core, and MySQL.\nSolarTint — macOS screen color-temperature app built with Swift and SwiftUI.\nDigitClassifier — RISC-V neural-network inference for handwritten digit classification.\nBearMaps — Java map rastering and route finding with A* search.\nScheme Interpreter — Scheme parser, interpreter, and interactive REPL built with Python.\n\n\n\n\n\n Back to top",
     "crumbs": [
-      "Competition"
+      "Home",
+      "Projects"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project3.html",
-    "href": "Cleansing_Projects/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/roomatch.html",
+    "href": "projects/roomatch.html",
+    "title": "RooMatch",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "October 2026 · React, TypeScript, ASP.NET Core (.NET 10), MySQL\nRooMatch is a full-stack apartment-management platform built to help housing staff manage apartment inventory and student assignments. It brings assignment and review work into one application, with rules that help staff assess whether an assignment can proceed.\n\n\nThe application supports the process of assigning students to apartments and reviewing those assignments. The workflow is designed around the information housing staff need to make and evaluate assignment decisions.\n\n\n\n\nValidates contract information and student eligibility as part of the assignment process.\nTracks apartment capacity and detects conflicts before assignments are finalized.\n\n\n\n\nThe client is built with React and TypeScript. The application uses an ASP.NET Core (.NET 10) backend and MySQL for data storage.",
     "crumbs": [
-      "Data Cleansing",
-      "Project 3"
+      "Home",
+      "RooMatch"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project1.html",
-    "href": "Cleansing_Projects/project1.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/roomatch.html#assignment-and-review-workflows",
+    "href": "projects/roomatch.html#assignment-and-review-workflows",
+    "title": "RooMatch",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "The application supports the process of assigning students to apartments and reviewing those assignments. The workflow is designed around the information housing staff need to make and evaluate assignment decisions.",
     "crumbs": [
-      "Data Cleansing",
-      "Project 1"
+      "Home",
+      "RooMatch"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project4.html",
-    "href": "Cleansing_Projects/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/roomatch.html#validation-and-capacity-checks",
+    "href": "projects/roomatch.html#validation-and-capacity-checks",
+    "title": "RooMatch",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Validates contract information and student eligibility as part of the assignment process.\nTracks apartment capacity and detects conflicts before assignments are finalized.",
     "crumbs": [
-      "Data Cleansing",
-      "Project 4"
+      "Home",
+      "RooMatch"
     ]
   },
   {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/roomatch.html#technology",
+    "href": "projects/roomatch.html#technology",
+    "title": "RooMatch",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "The client is built with React and TypeScript. The application uses an ASP.NET Core (.NET 10) backend and MySQL for data storage.",
     "crumbs": [
-      "Full Stack",
-      "Project 2"
+      "Home",
+      "RooMatch"
     ]
   },
   {
-    "objectID": "Full_Stack/project5.html",
-    "href": "Full_Stack/project5.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/bearmaps.html",
+    "href": "projects/bearmaps.html",
+    "title": "BearMaps",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Java · GitHub\nBearMaps is a Java mapping application built around OpenStreetMap data. It supports map rastering and route finding, bringing geographic data and routing requests together in one application.\n\n\nThe application parses OpenStreetMap data into a graph that can be used by its map and routing features. It serves map API requests and generates rasterized map output.\n\n\n\nFor route requests, BearMaps searches the map graph with the A* algorithm to find a path between locations. The project also includes a custom hash-table data structure.\n\n\n\nImplemented in Java, with OpenStreetMap data as the source for map features and the graph used in route finding.",
     "crumbs": [
-      "Full Stack",
-      "Project 5"
+      "Home",
+      "BearMaps"
     ]
   },
   {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/bearmaps.html#map-data-and-rastering",
+    "href": "projects/bearmaps.html#map-data-and-rastering",
+    "title": "BearMaps",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "The application parses OpenStreetMap data into a graph that can be used by its map and routing features. It serves map API requests and generates rasterized map output.",
     "crumbs": [
-      "Competition",
-      "Project 3"
+      "Home",
+      "BearMaps"
     ]
   },
   {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/bearmaps.html#route-finding",
+    "href": "projects/bearmaps.html#route-finding",
+    "title": "BearMaps",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "For route requests, BearMaps searches the map graph with the A* algorithm to find a path between locations. The project also includes a custom hash-table data structure.",
     "crumbs": [
-      "Competition",
-      "Project 1"
+      "Home",
+      "BearMaps"
     ]
   },
   {
-    "objectID": "Competition/project4.html",
-    "href": "Competition/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/bearmaps.html#technology",
+    "href": "projects/bearmaps.html#technology",
+    "title": "BearMaps",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Implemented in Java, with OpenStreetMap data as the source for map features and the graph used in route finding.",
     "crumbs": [
-      "Competition",
-      "Project 4"
+      "Home",
+      "BearMaps"
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/digitclassifier.html",
+    "href": "projects/digitclassifier.html",
+    "title": "DigitClassifier",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project5.html",
-    "href": "Cleansing_Exploration/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
+    "text": "RISC-V Assembly, Python · GitHub\nDigitClassifier is a handwritten-digit classifier that runs its neural-network inference pipeline in RISC-V assembly. The project applies the model to images from the MNIST dataset and produces a predicted digit.\n\n\nThe assembly implementation carries out the operations needed to transform an input image into a classification. It includes matrix operations, ReLU activation, and an Argmax step that selects the predicted class.\n\n\n\nPython unit tests verify the implementation’s operations and classification behavior, providing a way to check the low-level assembly work.\n\n\n\nRISC-V assembly is used for the inference implementation, with Python used for testing.",
     "crumbs": [
-      "Story Telling"
+      "Home",
+      "DigitClassifier"
     ]
   },
   {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
+    "objectID": "projects/digitclassifier.html#inference-pipeline",
+    "href": "projects/digitclassifier.html#inference-pipeline",
+    "title": "DigitClassifier",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "The assembly implementation carries out the operations needed to transform an input image into a classification. It includes matrix operations, ReLU activation, and an Argmax step that selects the predicted class.",
     "crumbs": [
-      "Story Telling"
+      "Home",
+      "DigitClassifier"
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
+    "objectID": "projects/digitclassifier.html#testing",
+    "href": "projects/digitclassifier.html#testing",
+    "title": "DigitClassifier",
     "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Python unit tests verify the implementation’s operations and classification behavior, providing a way to check the low-level assembly work.",
     "crumbs": [
-      "Machine Learning",
-      "Project 2"
+      "Home",
+      "DigitClassifier"
     ]
   },
   {
-    "objectID": "Machine_Learning/project5.html",
-    "href": "Machine_Learning/project5.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/digitclassifier.html#technology",
+    "href": "projects/digitclassifier.html#technology",
+    "title": "DigitClassifier",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "RISC-V assembly is used for the inference implementation, with Python used for testing.",
     "crumbs": [
-      "Machine Learning",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project5.html",
-    "href": "Story_Telling/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project4.html",
-    "href": "Story_Telling/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
+      "Home",
+      "DigitClassifier"
     ]
   },
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Garrison Liu | Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Computer Science student and software engineer\ngarrison.liu@outlook.com | LinkedIn | Download PDF\n\n\nComputer Science student at Brigham Young University–Idaho with hands-on experience in embedded vehicle software, full-stack application development, software testing, and open-source contributions.\n\n\n\n\nLanguages: Python, Java, C, C++, Swift, JavaScript, TypeScript, Assembly\nFrameworks and technologies: React, SwiftUI, ASP.NET Core, .NET, MySQL\nTools: Git, GitHub\n\n\n\n\n\n\nOctober 2026 – Present · Rexburg, Idaho\n\nAssist students with computer systems concepts, including digital logic, CPU architecture, and memory systems.\nGuide students through technical problems and lab exercises, helping them understand course material and troubleshoot issues.\n\n\n\n\nSeptember 2025 – Present · Rexburg, Idaho\n\nDevelop software for a vehicle pedal system, converting potentiometer analog signals into digital values for reliable driver input.\nTest, calibrate, and debug signal-processing logic and collaborate on integration with other vehicle subsystems.\n\n\n\n\nNovember 2024 – Present · GitHub\n\nContribute to the CS-self-learning project by improving documentation and managing learning-resource data.\nUpdate project content and website functionality using MkDocs, collaborating with maintainers and contributors through reviewed pull requests.\n\n\n\n\nFebruary 2025 – August 2025 · Shenzhen, China\n\nTested core functions of the EarlyVue VS30 vital signs monitor and Philips Device Management Dashboard, including vital-sign accuracy, remote diagnostics, device health monitoring, and software updates.\nReproduced and troubleshot defects with cross-functional teams, documented test results, and identified opportunities to improve usability and reliability.\n\n\n\n\n\n\n\nOctober 2026 · React, TypeScript, ASP.NET Core (.NET 10), MySQL\n\nBuilt a full-stack apartment-management platform for housing staff to manage apartments and student assignments.\nDeveloped assignment and review workflows with contract validation, eligibility checks, capacity management, and conflict detection.\n\n\n\n\nJanuary 2026 · Swift, SwiftUI · GitHub\n\nDeveloped a macOS app that adjusts screen color temperature based on real-time solar elevation.\nIntegrated CoreLocation, solar-position algorithms, and overlay rendering to provide smooth color transitions while preserving normal system interaction.\n\n\n\n\n\n\n\nBrigham Young University–Idaho · Rexburg, Idaho\nSeptember 2025 – Present · GPA: 4.0/4.0"
   },
   {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#profile",
+    "href": "resume.html#profile",
+    "title": "Garrison Liu | Resume",
     "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Computer Science student at Brigham Young University–Idaho with hands-on experience in embedded vehicle software, full-stack application development, software testing, and open-source contributions."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Garrison Liu | Resume",
+    "section": "",
+    "text": "Languages: Python, Java, C, C++, Swift, JavaScript, TypeScript, Assembly\nFrameworks and technologies: React, SwiftUI, ASP.NET Core, .NET, MySQL\nTools: Git, GitHub"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Garrison Liu | Resume",
+    "section": "",
+    "text": "October 2026 – Present · Rexburg, Idaho\n\nAssist students with computer systems concepts, including digital logic, CPU architecture, and memory systems.\nGuide students through technical problems and lab exercises, helping them understand course material and troubleshoot issues.\n\n\n\n\nSeptember 2025 – Present · Rexburg, Idaho\n\nDevelop software for a vehicle pedal system, converting potentiometer analog signals into digital values for reliable driver input.\nTest, calibrate, and debug signal-processing logic and collaborate on integration with other vehicle subsystems.\n\n\n\n\nNovember 2024 – Present · GitHub\n\nContribute to the CS-self-learning project by improving documentation and managing learning-resource data.\nUpdate project content and website functionality using MkDocs, collaborating with maintainers and contributors through reviewed pull requests.\n\n\n\n\nFebruary 2025 – August 2025 · Shenzhen, China\n\nTested core functions of the EarlyVue VS30 vital signs monitor and Philips Device Management Dashboard, including vital-sign accuracy, remote diagnostics, device health monitoring, and software updates.\nReproduced and troubleshot defects with cross-functional teams, documented test results, and identified opportunities to improve usability and reliability."
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Garrison Liu | Resume",
+    "section": "",
+    "text": "October 2026 · React, TypeScript, ASP.NET Core (.NET 10), MySQL\n\nBuilt a full-stack apartment-management platform for housing staff to manage apartments and student assignments.\nDeveloped assignment and review workflows with contract validation, eligibility checks, capacity management, and conflict detection.\n\n\n\n\nJanuary 2026 · Swift, SwiftUI · GitHub\n\nDeveloped a macOS app that adjusts screen color temperature based on real-time solar elevation.\nIntegrated CoreLocation, solar-position algorithms, and overlay rendering to provide smooth color transitions while preserving normal system interaction."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Garrison Liu | Resume",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Brigham Young University–Idaho · Rexburg, Idaho\nSeptember 2025 – Present · GPA: 4.0/4.0"
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "projects/scheme-interpreter.html",
+    "href": "projects/scheme-interpreter.html",
+    "title": "Scheme Interpreter",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
-  },
-  {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
-  },
-  {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "Machine_Learning/project4.html",
-    "href": "Machine_Learning/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Python · GitHub\nThis project implements a small Scheme interpreter in Python. It reads Scheme expressions, parses them with a recursive-descent parser, and evaluates them in an interactive REPL.\n\n\nThe parser turns input expressions into structures the interpreter can evaluate. The REPL makes it possible to enter expressions interactively and inspect their results as the interpreter runs.\n\n\n\n\nSupports higher-order functions, allowing functions to be used as values and passed to other functions.\nImplements lexical scoping with environment-based closures so functions retain the environment in which they were defined.\n\n\n\n\nBuilt in Python, using a recursive-descent parser, interpreter, and interactive REPL.",
     "crumbs": [
-      "Machine Learning",
-      "Project 4"
+      "Home",
+      "Scheme Interpreter"
     ]
   },
   {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/scheme-interpreter.html#parsing-and-evaluation",
+    "href": "projects/scheme-interpreter.html#parsing-and-evaluation",
+    "title": "Scheme Interpreter",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "The parser turns input expressions into structures the interpreter can evaluate. The REPL makes it possible to enter expressions interactively and inspect their results as the interpreter runs.",
     "crumbs": [
-      "Machine Learning",
-      "Project 1"
+      "Home",
+      "Scheme Interpreter"
     ]
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/scheme-interpreter.html#language-features",
+    "href": "projects/scheme-interpreter.html#language-features",
+    "title": "Scheme Interpreter",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Supports higher-order functions, allowing functions to be used as values and passed to other functions.\nImplements lexical scoping with environment-based closures so functions retain the environment in which they were defined.",
     "crumbs": [
-      "Machine Learning",
-      "Project 3"
+      "Home",
+      "Scheme Interpreter"
     ]
   },
   {
-    "objectID": "ml.html",
-    "href": "ml.html",
-    "title": "about me",
+    "objectID": "projects/scheme-interpreter.html#technology",
+    "href": "projects/scheme-interpreter.html#technology",
+    "title": "Scheme Interpreter",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "Built in Python, using a recursive-descent parser, interpreter, and interactive REPL.",
     "crumbs": [
-      "Machine Learning"
+      "Home",
+      "Scheme Interpreter"
     ]
   },
   {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
-    "title": "about me",
+    "objectID": "projects/solartint.html",
+    "href": "projects/solartint.html",
+    "title": "SolarTint",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "January 2026 · Swift, SwiftUI · GitHub\nSolarTint is a macOS app that adjusts screen color temperature in response to the sun’s position. It combines location information and solar-position calculations to make the screen adjustment follow real-time solar elevation.\n\n\nThe app uses CoreLocation together with solar-position algorithms to determine solar elevation. This information drives the color-temperature adjustment in real time.\n\n\n\nSolarTint renders the adjustment as an overlay and transitions smoothly between color settings. The overlay is designed to preserve normal system interaction while the screen appearance changes.\n\n\n\nBuilt for macOS with Swift and SwiftUI, with CoreLocation for location services and custom solar-position calculations for the adjustment behavior.",
     "crumbs": [
-      "Machine Learning"
+      "Home",
+      "SolarTint"
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project4.html",
-    "href": "Cleansing_Exploration/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/solartint.html#location-aware-adjustment",
+    "href": "projects/solartint.html#location-aware-adjustment",
+    "title": "SolarTint",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Competition/project5.html",
-    "href": "Competition/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "The app uses CoreLocation together with solar-position algorithms to determine solar elevation. This information drives the color-temperature adjustment in real time.",
     "crumbs": [
-      "Competition",
-      "Project 5"
+      "Home",
+      "SolarTint"
     ]
   },
   {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/solartint.html#screen-rendering",
+    "href": "projects/solartint.html#screen-rendering",
+    "title": "SolarTint",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "SolarTint renders the adjustment as an overlay and transitions smoothly between color settings. The overlay is designed to preserve normal system interaction while the screen appearance changes.",
     "crumbs": [
-      "Competition",
-      "Project 2"
+      "Home",
+      "SolarTint"
     ]
   },
   {
-    "objectID": "Full_Stack/project4.html",
-    "href": "Full_Stack/project4.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "projects/solartint.html#technology",
+    "href": "projects/solartint.html#technology",
+    "title": "SolarTint",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Built for macOS with Swift and SwiftUI, with CoreLocation for location services and custom solar-position calculations for the adjustment behavior.",
     "crumbs": [
-      "Full Stack",
-      "Project 4"
+      "Home",
+      "SolarTint"
     ]
   },
   {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "awards.html",
+    "href": "awards.html",
+    "title": "Awards",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Honorable Mention · November 2026 · Rexburg, Idaho\nAt BYU-Idaho’s 24-hour i-Hack, I served as a team project lead. I coordinated task assignments and set project priorities to help the team stay focused through the fast-paced event.\n\n\n\nOrganized team responsibilities and kept work aligned with the project’s priorities.\nLed the team through the 24-hour build and delivered a completed project.\nEarned an Honorable Mention for the team’s project.\n\nView the event entry.",
     "crumbs": [
-      "Full Stack",
-      "Project 1"
+      "Home",
+      "Awards & Hackathons"
     ]
   },
   {
-    "objectID": "Full_Stack/project3.html",
-    "href": "Full_Stack/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "awards.html#byu-idaho-i-hack-2026-hack-the-norm",
+    "href": "awards.html#byu-idaho-i-hack-2026-hack-the-norm",
+    "title": "Awards",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "text": "Honorable Mention · November 2026 · Rexburg, Idaho\nAt BYU-Idaho’s 24-hour i-Hack, I served as a team project lead. I coordinated task assignments and set project priorities to help the team stay focused through the fast-paced event.\n\n\n\nOrganized team responsibilities and kept work aligned with the project’s priorities.\nLed the team through the 24-hour build and delivered a completed project.\nEarned an Honorable Mention for the team’s project.\n\nView the event entry.",
     "crumbs": [
-      "Full Stack",
-      "Project 3"
+      "Home",
+      "Awards & Hackathons"
     ]
   },
   {
-    "objectID": "Cleansing_Projects/project5.html",
-    "href": "Cleansing_Projects/project5.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 5"
-    ]
+    "text": "I am a Computer Science student at Brigham Young University–Idaho with experience in embedded software, software testing, full-stack development, and open-source contributions. I enjoy building reliable software that connects thoughtful engineering with practical user needs.\n\n\n\nEmbedded systems: Developing and testing vehicle pedal-input software for the Formula Hybrid Electric Society.\nFull-stack applications: Building RooMatch, an apartment-management platform with assignment, eligibility, and review workflows.\nmacOS development: Creating SolarTint, a SwiftUI app that adjusts screen color temperature using the sun’s position.\nSoftware quality: Testing medical-device software and contributing fixes to open-source projects.\n\n\n\n\n\n\nA full-stack apartment-management platform for housing staff, built with React, TypeScript, ASP.NET Core, and MySQL.\n\n\n\nA SwiftUI macOS app that adjusts display color temperature based on real-time solar elevation. View the project on GitHub.\n\n\n\n\nEmail me · LinkedIn · View my resume"
   },
   {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "index.html#what-i-work-on",
+    "href": "index.html#what-i-work-on",
+    "title": "About Me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
-    ]
+    "text": "Embedded systems: Developing and testing vehicle pedal-input software for the Formula Hybrid Electric Society.\nFull-stack applications: Building RooMatch, an apartment-management platform with assignment, eligibility, and review workflows.\nmacOS development: Creating SolarTint, a SwiftUI app that adjusts screen color temperature using the sun’s position.\nSoftware quality: Testing medical-device software and contributing fixes to open-source projects."
   },
   {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "About Me",
     "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
+    "text": "A full-stack apartment-management platform for housing staff, built with React, TypeScript, ASP.NET Core, and MySQL.\n\n\n\nA SwiftUI macOS app that adjusts display color temperature based on real-time solar elevation. View the project on GitHub."
   },
   {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "About Me",
     "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
+    "text": "Email me · LinkedIn · View my resume"
   }
 ]
