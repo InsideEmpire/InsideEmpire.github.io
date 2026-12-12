@@ -1,0 +1,29 @@
+---
+title: "BearMaps"
+sidebar: projects
+---
+
+# BearMaps
+
+Java · [GitHub](https://github.com/InsideEmpire/BearMap)
+
+BearMaps is a Java mapping application built around OpenStreetMap data. It
+supports map rastering and route finding, bringing geographic data and routing
+requests together in one application.
+
+## Map data and rastering
+
+The application parses OpenStreetMap data into a graph that can be used by its
+map and routing features. It serves map API requests and generates rasterized
+map output.
+
+## Route finding
+
+For route requests, BearMaps searches the map graph with the A* algorithm to
+find a path between locations. The project also includes a custom hash-table
+data structure.
+
+## Technology
+
+Implemented in Java, with OpenStreetMap data as the source for map features and
+the graph used in route finding.

@@ -1,0 +1,23 @@
+---
+title: "Awards"
+sidebar: awards
+---
+
+# Awards & Hackathons
+
+## BYU-Idaho i-Hack 2026: Hack the Norm
+
+**Honorable Mention** · November 2026 · Rexburg, Idaho
+
+At BYU-Idaho's 24-hour i-Hack, I served as a team project lead. I coordinated
+task assignments and set project priorities to help the team stay focused
+through the fast-paced event.
+
+### Leadership and delivery
+
+- Organized team responsibilities and kept work aligned with the project's
+  priorities.
+- Led the team through the 24-hour build and delivered a completed project.
+- Earned an **Honorable Mention** for the team's project.
+
+[View the event entry](awards/ihack-2026.qmd).

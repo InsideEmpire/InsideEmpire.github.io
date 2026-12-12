@@ -1,0 +1,17 @@
+---
+title: "Projects"
+sidebar: projects
+---
+
+# Projects
+
+- [RooMatch](projects/roomatch.qmd) — apartment management platform built with
+  React, TypeScript, ASP.NET Core, and MySQL.
+- [SolarTint](projects/solartint.qmd) — macOS screen color-temperature app
+  built with Swift and SwiftUI.
+- [DigitClassifier](projects/digitclassifier.qmd) — RISC-V neural-network
+  inference for handwritten digit classification.
+- [BearMaps](projects/bearmaps.qmd) — Java map rastering and route finding with
+  A* search.
+- [Scheme Interpreter](projects/scheme-interpreter.qmd) — Scheme parser,
+  interpreter, and interactive REPL built with Python.

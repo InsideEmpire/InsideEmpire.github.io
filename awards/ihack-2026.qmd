@@ -1,0 +1,12 @@
+---
+title: "BYU-Idaho i-Hack 2026"
+sidebar: awards
+---
+
+# BYU-Idaho i-Hack 2026: Hack the Norm
+
+`Honorable Mention` · `November 2026` · Rexburg, Idaho
+
+- Led a team during a 24-hour hackathon, coordinating task assignments and
+  project priorities.
+- Delivered a completed team project that received an Honorable Mention.

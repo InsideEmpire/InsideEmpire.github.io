@@ -1,0 +1,30 @@
+---
+title: "Scheme Interpreter"
+sidebar: projects
+---
+
+# Scheme Interpreter
+
+Python · [GitHub](https://github.com/InsideEmpire/ReplSchemeLite)
+
+This project implements a small Scheme interpreter in Python. It reads Scheme
+expressions, parses them with a recursive-descent parser, and evaluates them in
+an interactive REPL.
+
+## Parsing and evaluation
+
+The parser turns input expressions into structures the interpreter can
+evaluate. The REPL makes it possible to enter expressions interactively and
+inspect their results as the interpreter runs.
+
+## Language features
+
+- Supports higher-order functions, allowing functions to be used as values and
+  passed to other functions.
+- Implements lexical scoping with environment-based closures so functions
+  retain the environment in which they were defined.
+
+## Technology
+
+Built in Python, using a recursive-descent parser, interpreter, and interactive
+REPL.

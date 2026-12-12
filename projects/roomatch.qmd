@@ -1,0 +1,31 @@
+---
+title: "RooMatch"
+sidebar: projects
+---
+
+# RooMatch
+
+`October 2026` · React, TypeScript, ASP.NET Core (.NET 10), MySQL
+
+RooMatch is a full-stack apartment-management platform built to help housing
+staff manage apartment inventory and student assignments. It brings assignment
+and review work into one application, with rules that help staff assess whether
+an assignment can proceed.
+
+## Assignment and review workflows
+
+The application supports the process of assigning students to apartments and
+reviewing those assignments. The workflow is designed around the information
+housing staff need to make and evaluate assignment decisions.
+
+## Validation and capacity checks
+
+- Validates contract information and student eligibility as part of the
+  assignment process.
+- Tracks apartment capacity and detects conflicts before assignments are
+  finalized.
+
+## Technology
+
+The client is built with React and TypeScript. The application uses an
+ASP.NET Core (.NET 10) backend and MySQL for data storage.

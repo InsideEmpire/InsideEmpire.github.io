@@ -1,0 +1,29 @@
+---
+title: "SolarTint"
+sidebar: projects
+---
+
+# SolarTint
+
+`January 2026` · Swift, SwiftUI · [GitHub](https://github.com/InsideEmpire/SolarTint)
+
+SolarTint is a macOS app that adjusts screen color temperature in response to
+the sun's position. It combines location information and solar-position
+calculations to make the screen adjustment follow real-time solar elevation.
+
+## Location-aware adjustment
+
+The app uses CoreLocation together with solar-position algorithms to determine
+solar elevation. This information drives the color-temperature adjustment in
+real time.
+
+## Screen rendering
+
+SolarTint renders the adjustment as an overlay and transitions smoothly between
+color settings. The overlay is designed to preserve normal system interaction
+while the screen appearance changes.
+
+## Technology
+
+Built for macOS with Swift and SwiftUI, with CoreLocation for location services
+and custom solar-position calculations for the adjustment behavior.

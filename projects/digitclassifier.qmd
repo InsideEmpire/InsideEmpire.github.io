@@ -1,0 +1,28 @@
+---
+title: "DigitClassifier"
+sidebar: projects
+---
+
+# DigitClassifier
+
+RISC-V Assembly, Python · [GitHub](https://github.com/InsideEmpire/DigitClassifier-RISC-V)
+
+DigitClassifier is a handwritten-digit classifier that runs its neural-network
+inference pipeline in RISC-V assembly. The project applies the model to images
+from the MNIST dataset and produces a predicted digit.
+
+## Inference pipeline
+
+The assembly implementation carries out the operations needed to transform an
+input image into a classification. It includes matrix operations, ReLU
+activation, and an Argmax step that selects the predicted class.
+
+## Testing
+
+Python unit tests verify the implementation's operations and classification
+behavior, providing a way to check the low-level assembly work.
+
+## Technology
+
+RISC-V assembly is used for the inference implementation, with Python used for
+testing.

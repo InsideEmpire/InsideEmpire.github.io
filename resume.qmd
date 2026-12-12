@@ -44,9 +44,10 @@ software testing, and open-source contributions.
 ### Open-Source Contributor — csdiy.wiki
 `November 2024 – Present` · GitHub
 
-- Fix website issues and update code, configuration, and page functionality.
-- Improve project content and submit pull requests reviewed and merged by
-  maintainers.
+- Contribute to the CS-self-learning project by improving documentation and
+  managing learning-resource data.
+- Update project content and website functionality using MkDocs, collaborating
+  with maintainers and contributors through reviewed pull requests.
 
 ### Software Test Engineer Intern — Philips
 `February 2025 – August 2025` · Shenzhen, China
@@ -75,7 +76,6 @@ software testing, and open-source contributions.
   real-time solar elevation.
 - Integrated CoreLocation, solar-position algorithms, and overlay rendering to
   provide smooth color transitions while preserving normal system interaction.
-
 
 ## Education
 
